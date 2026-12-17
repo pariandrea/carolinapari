@@ -12,8 +12,8 @@ anyone: never upload private files.
 
 First publication (once):
 1. On GitHub create a new **public** repository `carolinapari` and upload the
-   7 pages, `style.css`, `script.js`, `CNAME` and the `images` and `cv`
-   folders. Do **not** upload the portfolio PDFs (`Portfolio_CarolinaPari.pdf`,
+   7 pages, `style.css`, `script.js`, `CNAME` and the `images`
+   folder. Do **not** upload the portfolio PDFs (`Portfolio_CarolinaPari.pdf`,
    `PortfolioCollettivo Rosole_2026.pdf`) or `CLAUDE.md`.
 2. **Settings → Pages**: *Deploy from a branch*, branch `main`, folder
    `/ (root)`, Save. Custom domain: `carolinapari.com`, Save.
@@ -43,10 +43,10 @@ resized to 1600 px on the long side).
 - `rammendi/`: Creative mending
 - `rosole/originali/`, `creazioni/originali/`, `rammendi/originali/`: the full original photos,
   with descriptive names, to choose from (the site uses cropped copies)
-- `da-smistare/`: photos still to sort
+- `patchwork/`, `testi-su-tela/`: sorted photos not on the site yet
 
-The `originali/` and `da-smistare/` folders stay only on this computer and
-are never uploaded (they are in `.gitignore`: some show faces).
+The `originali/` folders stay only on this computer and are never uploaded
+(they are in `.gitignore`).
 
 **Add a new piece:** copy one `<article class="look">…</article>`
 block in `sartoria.html` (or `laboratori.html`), change the `src="images/…"` names and the
@@ -99,4 +99,5 @@ Every text is written twice, once in
 `<span lang="it">…</span>` and once in `<span lang="en">…</span>`:
 change both.
 
-- CV: replace `cv/Carolina_Pari_CV_EN.pdf` with a newer version (same name).
+- CV: currently not on the site (being redone). To add it back, put the PDF
+  in `cv/` and follow the comment in `profilo.html` (menu link + download link).
