@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it" data-lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crochet Club — Carolina Pari</title>
+  <meta name="description" content="Crochet Club a Bologna con il Collettivo Rosole: date degli incontri e informazioni. Crochet Club in Bologna with Collettivo Rosole: meeting dates and info.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  HOW TO EDIT
+  - Every text appears twice: <span lang="it">…</span> and <span lang="en">…</span>.
+    Change both when you edit.
+  - The header and footer are repeated in all 7 pages (index, sartoria,
+    laboratori, crochet-club, creazioni, rammendi, profilo): if you change them, change them in every page.
+  - Photos live in the images/ folder. See README.md.
+-->
+
+<header class="top">
+  <a href="index.html" class="mark"><b>Carolina</b> Pari</a>
+  <nav>
+    <a href="sartoria.html"><span lang="it">Lavori sartoriali</span><span lang="en">Sartorial work</span></a>
+    <a href="laboratori.html"><span lang="it">Laboratori e workshop</span><span lang="en">Labs &amp; workshops</span></a>
+    <a href="crochet-club.html" aria-current="page">Crochet Club</a>
+    <a href="creazioni.html"><span lang="it">Creazioni quotidiane</span><span lang="en">Everyday creations</span></a>
+    <a href="rammendi.html"><span lang="it">Rammendo creativo</span><span lang="en">Creative mending</span></a>
+    <a href="profilo.html"><span lang="it">Profilo</span><span lang="en">Profile</span></a>
+    <a href="cv/Carolina_Pari_CV_EN.pdf">CV</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Lingua / Language">
+    <button type="button" data-set-lang="it">IT</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-set-lang="en">EN</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- CROCHET CLUB: the place to publish meeting dates.
+       New date: copy the TEMPLATE into "Prossimi incontri" (soonest first).
+       After the meeting: move that line to the top of "Incontri passati". -->
+  <section id="crochet-club" class="wrap">
+    <h2>Crochet Club</h2>
+    <p class="lead muted"><span lang="it">Incontri ricorrenti di uncinetto e socialità a Bologna, con il Collettivo Rosole.</span><span lang="en">Regular crochet and social meetings in Bologna, with Collettivo Rosole.</span></p>
+
+    <p class="club-text">
+      <span lang="it">Dal 2025 organizzo con il Collettivo Rosole il Crochet Club: appuntamenti ricorrenti in cui si lavora all'uncinetto insieme, si chiacchiera e ci si conosce. Quello che potrebbe sembrare un semplice passatempo diventa un momento di socialità e manualità, un atto di cura e di conoscenza reciproca: incontro dopo incontro, è nata una comunità.</span>
+      <span lang="en">Since 2025 I have organised the Crochet Club with Collettivo Rosole: regular meetings where people crochet together, chat and get to know each other. What might look like a simple pastime becomes a moment of socialising and handwork, an act of care and mutual knowledge: meeting after meeting, a community has grown.</span>
+    </p>
+    <p class="club-text"><span lang="it">Per partecipare o per informazioni:</span><span lang="en">To join or for information:</span> <a class="link" href="mailto:carolinart.pari@gmail.com">carolinart.pari@gmail.com</a></p>
+
+    <h3><span lang="it">Prossimi incontri</span><span lang="en">Upcoming meetings</span></h3>
+    <dl class="list">
+      <!-- TEMPLATE (copy from <div> to </div>; date as day.month.year):
+      <div><dt>15.01.2027</dt><dd><b>Adiacenze, Bologna</b> · 18:30<br><span class="muted"><span lang="it">Note: tema, cosa portare…</span><span lang="en">Notes: theme, what to bring…</span></span></dd></div>
+      -->
+      <!-- delete this line when you add the first date: -->
+      <div><dt>—</dt><dd class="muted"><span lang="it">Le prossime date saranno pubblicate qui.</span><span lang="en">The next dates will be published here.</span></dd></div>
+    </dl>
+
+    <h3><span lang="it">Incontri passati</span><span lang="en">Past meetings</span></h3>
+    <dl class="list">
+      <div><dt>2025–<span lang="it">oggi</span><span lang="en">now</span></dt><dd><b>Adiacenze, Bologna</b><br><span class="muted"><span lang="it">Incontri ricorrenti del club</span><span lang="en">Regular club meetings</span></span></dd></div>
+      <div><dt>2025</dt><dd><b>Padiglione Esprit Nouveau, Bologna</b><br><span class="muted"><span lang="it">Laboratorio partecipato nel programma <em>CLOSER – Becoming the city</em>, a cura di Adiacenze, Bologna Estate 2025</span><span lang="en">Participatory workshop in the <em>CLOSER – Becoming the city</em> programme, curated by Adiacenze, Bologna Estate 2025</span></span></dd></div>
+    </dl>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>© <span id="year">2026</span> Carolina Pari · <a class="link" href="mailto:carolinart.pari@gmail.com">carolinart.pari@gmail.com</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

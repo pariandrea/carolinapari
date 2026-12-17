@@ -1,0 +1,128 @@
+/* Style follows Carolina's PDF portfolio: white page, black typewriter text, photos edge to edge. */
+:root {
+  --ink: #111;
+  --muted: #666;
+  --line: #ddd;
+  --blue: #2a45c8;   /* the blue of her dress form, used only for hover/active */
+  --mono: "Courier Prime", "Courier New", Courier, monospace;
+  --max: 1180px;
+}
+
+/* language switch: hide the language that isn't active */
+html[data-lang="it"] [lang="en"]:not(html),
+html[data-lang="en"] [lang="it"]:not(html) { display: none !important; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 16px/1.55 var(--mono);
+}
+img { max-width: 100%; height: auto; display: block; }
+figure { margin: 0; }
+a { color: inherit; }
+h1, h2 { font-weight: 400; line-height: 1.15; margin: 0; }
+h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 700; margin-bottom: 28px; }
+.wrap { max-width: var(--max); margin-left: auto; margin-right: auto; padding-left: clamp(16px, 4vw, 40px); padding-right: clamp(16px, 4vw, 40px); }
+.muted { color: var(--muted); }
+.link { text-underline-offset: 3px; }
+.link:hover, .top nav a:hover { color: var(--blue); }
+main > section { padding-bottom: clamp(64px, 9vw, 120px); }
+main > section:first-child:not(.cover) { padding-top: clamp(40px, 6vw, 72px); }
+
+/* ---------- Header ---------- */
+.top {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; gap: 24px;
+  padding: 12px clamp(16px, 4vw, 40px);
+  background: rgba(255, 255, 255, .95);
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.mark { text-decoration: none; font-size: 16px; white-space: nowrap; }
+.top nav { display: flex; gap: 18px; margin-left: auto; }
+.top nav a { text-decoration: none; white-space: nowrap; }
+.top nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.lang-switch { display: flex; gap: 4px; color: var(--muted); }
+.lang-switch button { font: inherit; padding: 0; border: 0; background: none; cursor: pointer; color: var(--muted); }
+.lang-switch button.on { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Cover (as the first slide) ---------- */
+.cover-img { width: 100%; height: 72vh; min-height: 320px; object-fit: cover; }
+.cover-img.short { height: 40vh; min-height: 220px; margin-bottom: 40px; }
+/* ---------- Home: two large links to the section pages ---------- */
+.cover { padding-bottom: clamp(40px, 6vw, 72px) !important; }
+.doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 48px); }
+.door { display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
+.door img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 10px; }
+.door:hover b { color: var(--blue); }
+
+.cover h1 { font-size: clamp(30px, 5vw, 56px); margin-top: 36px; }
+.role { color: var(--muted); margin: 10px 0 0; }
+
+/* ---------- Photo + text side by side (Profile, Collettivo Rosole intro) ---------- */
+.split { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
+.split > img { max-height: 80vh; width: auto; }
+.works > .split { margin-bottom: clamp(48px, 7vw, 88px); }
+h3 { font-size: 18px; margin: 0 0 16px; }
+.individual { margin-top: clamp(48px, 7vw, 88px); }
+
+/* ---------- Works: one row of photos per piece, caption below ---------- */
+.lead { margin: -16px 0 32px; }
+.look { margin-bottom: clamp(48px, 7vw, 88px); }
+/* script.js sets --r (photo width/height) on each figure, so all photos in a row share one height */
+.photos { display: flex; max-width: min(100%, calc(var(--sum, 4) * min(78vh, 760px))); margin: 0 auto; }
+.photos figure { flex: var(--r, 1) 1 0; min-width: 0; }
+.photos img { width: 100%; height: auto; }
+.caps { font-size: 14px; margin-top: 14px; }
+.caps p { margin: 0 0 8px; max-width: 110ch; }
+
+/* ---------- Creative mending: grid of cards, newest first ---------- */
+.mends { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 40px 28px; }
+.mend img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 10px; }
+.mend p { margin: 0 0 4px; font-size: 14px; }
+.mend img.square { aspect-ratio: 1; }
+.mend img.whole { aspect-ratio: auto; } /* show the whole photo, e.g. text that must not be cut */
+.mends { grid-auto-flow: dense; } /* before/after cards span 2 columns; dense fills the gaps they leave */
+.mend figure { margin: 0; }
+.ba { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; } /* 2 or 3 photos side by side */
+.ba figcaption { margin: -6px 0 10px; font-size: 12px; color: var(--muted); }
+@media (min-width: 761px) { .mend.pair { grid-column: span 2; } }
+.mend.wide { grid-column: 1 / -1; } /* card across the whole row */
+
+/* ---------- Experience & projects lists ---------- */
+.list { margin: 0; border-top: 1px solid var(--line); }
+.list > div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.list dt { color: var(--muted); }
+.list dd { margin: 0; }
+#crochet-club h3 { margin: 56px 0 16px; }
+.club-text { max-width: 68ch; }
+.skills { margin-top: 24px; font-size: 14px; }
+
+/* ---------- Contact & footer ---------- */
+.contact h2 { margin-bottom: 16px; }
+.contact p { margin: 4px 0; }
+footer { color: var(--muted); font-size: 13px; padding-bottom: 32px; }
+
+/* ---------- Phones & tablets ---------- */
+/* 7 menu items: below 1260px the menu gets its own row under the name */
+@media (max-width: 1260px) {
+  .top { flex-wrap: wrap; gap: 10px; }
+  .top nav { order: 3; width: 100%; margin: 0; gap: 16px; overflow-x: auto; }
+  .lang-switch { margin-left: auto; }
+}
+
+@media (max-width: 760px) {
+  .split, .doors { grid-template-columns: 1fr; }
+  /* photos: two-column grid instead of one long row */
+  .photos { flex-wrap: wrap; max-width: 100%; }
+  .photos figure { flex: 0 0 50%; }
+  .photos img { aspect-ratio: 2 / 3; object-fit: cover; }
+  .list > div { grid-template-columns: 1fr; gap: 4px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

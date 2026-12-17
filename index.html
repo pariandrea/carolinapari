@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it" data-lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carolina Pari — Modellista, costumista, artista tessile</title>
+  <meta name="description" content="Carolina Pari: modellista, assistente costumista e artista tessile a Bologna. Pattern maker, costume assistant and textile artist based in Bologna.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  HOW TO EDIT
+  - Every text appears twice: <span lang="it">…</span> and <span lang="en">…</span>.
+    Change both when you edit.
+  - The header and footer are repeated in all 7 pages (index, sartoria,
+    laboratori, crochet-club, creazioni, rammendi, profilo): if you change them, change them in every page.
+  - Photos live in the images/ folder. See README.md.
+-->
+
+<header class="top">
+  <a href="index.html" class="mark"><b>Carolina</b> Pari</a>
+  <nav>
+    <a href="sartoria.html"><span lang="it">Lavori sartoriali</span><span lang="en">Sartorial work</span></a>
+    <a href="laboratori.html"><span lang="it">Laboratori e workshop</span><span lang="en">Labs &amp; workshops</span></a>
+    <a href="crochet-club.html">Crochet Club</a>
+    <a href="creazioni.html"><span lang="it">Creazioni quotidiane</span><span lang="en">Everyday creations</span></a>
+    <a href="rammendi.html"><span lang="it">Rammendo creativo</span><span lang="en">Creative mending</span></a>
+    <a href="profilo.html"><span lang="it">Profilo</span><span lang="en">Profile</span></a>
+    <a href="cv/Carolina_Pari_CV_EN.pdf">CV</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Lingua / Language">
+    <button type="button" data-set-lang="it">IT</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-set-lang="en">EN</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- COVER -->
+  <section class="cover">
+    <img class="cover-img" src="images/copertina.jpg" alt="" width="1200" height="1600">
+    <div class="wrap">
+      <h1><b>Carolina</b> Pari</h1>
+      <p class="role">
+        <span lang="it">Modellista, assistente costumista e artista tessile — Bologna</span>
+        <span lang="en">Pattern maker, costume assistant and textile artist — Bologna</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- TWO DOORS: one link per section page -->
+  <section class="wrap doors">
+    <a class="door" href="sartoria.html">
+      <img src="images/sartoria/01-giacca-1.jpg" alt="" width="1067" height="1600">
+      <b><span lang="it">Lavori sartoriali →</span><span lang="en">Sartorial work →</span></b>
+      <span class="muted"><span lang="it">Capi e accessori: modellistica e confezione</span><span lang="en">Garments and accessories: pattern making and construction</span></span>
+    </a>
+    <a class="door" href="laboratori.html">
+      <img src="images/rosole/03-cadavre-1.jpg" alt="" width="1314" height="1600">
+      <b><span lang="it">Laboratori e workshop →</span><span lang="en">Labs &amp; workshops →</span></b>
+      <span class="muted"><span lang="it">Arti tessili con il Collettivo Rosole e laboratori individuali</span><span lang="en">Textile arts with Collettivo Rosole and individual workshops</span></span>
+    </a>
+    <a class="door" href="rammendi.html">
+      <img src="images/rammendi/02-maglia-verde.jpg" alt="" width="800" height="1000">
+      <b><span lang="it">Rammendo creativo →</span><span lang="en">Creative mending →</span></b>
+      <span class="muted"><span lang="it">Oggetti quotidiani, rammendati: una raccolta in continuo aggiornamento</span><span lang="en">Everyday objects, mended: an ongoing collection</span></span>
+    </a>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>© <span id="year">2026</span> Carolina Pari · <a class="link" href="mailto:carolinart.pari@gmail.com">carolinart.pari@gmail.com</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

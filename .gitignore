@@ -1,0 +1,13 @@
+.DS_Store
+# style reference only: 47 MB and contains her phone number, never publish
+Portfolio_CarolinaPari.pdf
+PortfolioCollettivo Rosole_2026.pdf
+
+# photos still to sort: originals, may show faces; never commit
+images/da-smistare/
+images/rammendi/originali/
+images/rosole/originali/
+images/creazioni/originali/
+
+# internal notes, local only
+CLAUDE.md
