@@ -42,8 +42,9 @@ main > section:first-child:not(.cover) { padding-top: clamp(40px, 6vw, 72px); }
   font-size: 14px;
 }
 .mark { text-decoration: none; font-size: 16px; white-space: nowrap; }
-.top nav { display: flex; gap: 18px; margin-left: auto; }
+.top nav { display: flex; gap: 14px; margin-left: auto; }
 .top nav a { text-decoration: none; white-space: nowrap; }
+.top nav a:not(:last-child)::after { content: "·"; display: inline-block; margin-left: 14px; color: var(--muted); font-weight: 400; } /* separator between menu items */
 .top nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .lang-switch { display: flex; gap: 4px; color: var(--muted); }
 .lang-switch button { font: inherit; padding: 0; border: 0; background: none; cursor: pointer; color: var(--muted); }
@@ -107,10 +108,10 @@ h3 { font-size: 18px; margin: 0 0 16px; }
 footer { color: var(--muted); font-size: 13px; padding-bottom: 32px; }
 
 /* ---------- Phones & tablets ---------- */
-/* 7 menu items: below 1260px the menu gets its own row under the name */
-@media (max-width: 1260px) {
+/* below 1000px the menu gets its own row under the name, wrapping on phones */
+@media (max-width: 1000px) {
   .top { flex-wrap: wrap; gap: 10px; }
-  .top nav { order: 3; width: 100%; margin: 0; gap: 16px; overflow-x: auto; }
+  .top nav { order: 3; width: 100%; margin: 0; flex-wrap: wrap; gap: 6px 14px; }
   .lang-switch { margin-left: auto; }
 }
 
