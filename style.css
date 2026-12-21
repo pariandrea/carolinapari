@@ -30,7 +30,7 @@ h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 700; margin-bottom: 28px; }
 .link { text-underline-offset: 3px; }
 .link:hover, .top nav a:hover { color: var(--blue); }
 main > section { padding-bottom: clamp(64px, 9vw, 120px); }
-main > section:first-child:not(.cover) { padding-top: clamp(40px, 6vw, 72px); }
+main > section:first-child { padding-top: clamp(40px, 6vw, 72px); }
 
 /* ---------- Header ---------- */
 .top {
@@ -51,8 +51,6 @@ main > section:first-child:not(.cover) { padding-top: clamp(40px, 6vw, 72px); }
 .lang-switch button.on { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Cover (as the first slide) ---------- */
-.cover-img { width: 100%; height: 72vh; min-height: 320px; object-fit: cover; }
-.cover-img.short { height: 40vh; min-height: 220px; margin-bottom: 40px; }
 /* ---------- Home: one tile per section page ---------- */
 .cover { padding-bottom: clamp(40px, 6vw, 72px) !important; }
 .doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 48px); }
@@ -60,7 +58,7 @@ main > section:first-child:not(.cover) { padding-top: clamp(40px, 6vw, 72px); }
 .door img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 10px; }
 .door:hover b { color: var(--blue); }
 
-.cover h1 { font-size: clamp(30px, 5vw, 56px); margin-top: 36px; }
+.cover h1 { font-size: clamp(30px, 5vw, 56px); }
 .role { color: var(--muted); margin: 10px 0 0; }
 
 /* ---------- Photo + text side by side (Profile, Collettivo Rosole intro) ---------- */

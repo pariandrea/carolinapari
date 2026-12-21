@@ -34,7 +34,6 @@ GitHub, commit, and the site updates by itself within a minute or two.
 All photos are in the `images` folder (taken from the PDF portfolio,
 resized to 1600 px on the long side).
 
-- `copertina.jpg`: the fabric close-up at the top and above Contacts
 - `ritratto.jpg`: the portrait in Profile
 - `sartoria/`: the pieces in Sartorial work (`01-giacca-1.jpg` …
   `11-borsa-3.jpg`), numbered in the same order as the page
