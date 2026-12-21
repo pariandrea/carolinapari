@@ -53,7 +53,7 @@ main > section:first-child:not(.cover) { padding-top: clamp(40px, 6vw, 72px); }
 /* ---------- Cover (as the first slide) ---------- */
 .cover-img { width: 100%; height: 72vh; min-height: 320px; object-fit: cover; }
 .cover-img.short { height: 40vh; min-height: 220px; margin-bottom: 40px; }
-/* ---------- Home: two large links to the section pages ---------- */
+/* ---------- Home: one tile per section page ---------- */
 .cover { padding-bottom: clamp(40px, 6vw, 72px) !important; }
 .doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 48px); }
 .door { display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
