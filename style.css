@@ -75,6 +75,10 @@ h3 { font-size: 18px; margin: 0 0 16px; }
 .photos { display: flex; max-width: min(100%, calc(var(--sum, 4) * min(78vh, 760px))); margin: 0 auto; }
 .photos figure { flex: var(--r, 1) 1 0; min-width: 0; }
 .photos img { width: 100%; height: auto; }
+@media (min-width: 761px) { /* "photos even": equal-width squares, cropped around the centre */
+  .photos.even figure { flex: 1 1 0; }
+  .photos.even img { aspect-ratio: 1; object-fit: cover; }
+}
 .caps { font-size: 14px; margin-top: 14px; }
 .caps p { margin: 0 0 8px; max-width: 110ch; }
 
@@ -125,3 +129,6 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 32px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Creazioni is hidden for now (menu + home tile): delete this rule to show it again */
+a[href="creazioni.html"] { display: none; }
