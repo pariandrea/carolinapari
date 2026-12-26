@@ -36,7 +36,7 @@ resized to 1600 px on the long side).
 
 - `ritratto.jpg`: the portrait in Profile
 - `sartoria/`: the pieces in Sartorial work (`01-giacca-1.jpg` …
-  `11-borsa-3.jpg`), numbered in the same order as the page
+  `12-gilet-2.jpg`), numbered in the same order as the page
 - `rosole/`: Creative labs & workshops (Collettivo Rosole)
 - `creazioni/`: Creations for everyday life
 - `rammendi/`: Creative mending
